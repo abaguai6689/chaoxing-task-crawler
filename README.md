@@ -1,5 +1,5 @@
 # 学习通作业 / 考试抓取工具
-由于原项目无法识别到我账号中的正常课程，遂二改
+由于原项目无法识别到我账号中的正常课程，遂二改并增加了一些功能
 在 [TansyZenix/Chaoxing-Learning-Task-Crawler](https://github.com/TansyZenix/Chaoxing-Learning-Task-Crawler)
 的基础上重构的命令行工具：保留它抓取 `div.questionLi`、导出文档的核心能力，
 并合并了 [notnotype/xxt](https://github.com/notnotype/xxt) 的账号密码登录与课程识别。
